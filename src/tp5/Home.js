@@ -1,7 +1,7 @@
 import React from 'react';
 function Home() {
     return(
-      <h1>Bienvenue sur le Blog</h1>
+      <h1>Bienvenue sur my GITHUB</h1>
 
     );
 }
